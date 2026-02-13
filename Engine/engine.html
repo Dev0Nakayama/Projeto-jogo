@@ -1,0 +1,104 @@
+<script src="engine.js" defer></script>
+<href="engine.css" rel="stylesheet">
+
+<div id="navBar">
+    <button onclick="mudaAba('raca')">Raça</button>
+    <button onclick="mudaAba('item')">Item</button>
+    <button onclick="mudaAba('pesquisa')">Pesquisa</button>
+</div>
+<hr>
+
+<div id="raca" class="aba">
+    <span>Gerencimento de raça</span><br>
+    <span>Nome da raça</span>
+    <input type="text" id="nomeNovaRaca">
+    <hr>
+    <span>Atributação</span>
+    
+    <span>Vitalidade: </span>
+    <input type="number" class="defAtributo" id="defVitalidade"><br>
+    <span>força: </span>
+    <input type="number" class="defAtributo" id="defForca"><br>
+    <span>Agilidade: </span>
+    <input type="number" class="defAtributo" id="defAgil"><br>
+    <span>Inteligencia: </span>
+    <input type="number" class="defAtributo" id="defInt"><br>
+    <span>Percepção: </span>
+    <input type="number" class="defAtributo" id="defPercep"><br>
+    <span>Carisma: </span>
+    <input type="number" class="defAtributo" id="defCaris"><br>
+    <button id="salvaRaca" onclick="adicionarRaca()">Cadastrar Raça</button><br>
+    <span id="racaResul"></span>
+    <hr>
+    <span>Raças cadastradas</span>
+    <button onclick="listarRaca()">Atualizar Lista</button>
+    <ol id="listaRaca">
+
+    </ol>
+</div>
+
+
+<div id="item" class="aba" style="display:none">
+    <hr>
+    <span>Gerenciamento de Itens</span>
+    <span>nome do Item:</span>
+    <input type="text">
+    <br>
+    <span>pesquisa relativa</span>
+    <select name="" id="">
+        <option value="">Lista Pesquisas</option>
+    </select>
+    <br>
+    <span>Estagio do game</span>
+    <select name="" id="">
+        <option value="">Sobrevivencia individual</option>
+        <option value="">Sobrevivencia Grupo</option>
+        <option value="">Facção</option>
+        <option value="">Cidade</option>
+    </select>
+    <br>
+    <span>Adicional de atributo causado pelo item</span>
+    <span>Vitalidade: </span><input type="number" id="defVitalidade"><br>
+    <span>força: </span> <input type="number" id="defForca"><br>
+    <span>Agilidade: </span> <input type="number" id="defAgil"><br>
+    <span>Inteligencia: </span><input type="number" id="defInt"><br>
+    <span>Percepção: </span><input type="number" id="defPercep"><br>
+    <span>Carisma: </span> <input type="number" id="defCaris"><br>
+    <span>Pontos disponiveis para gasta no item:</span><span>0(cada fase do tem numero de atributo x para gasta)</span><br>
+    <button>Cadastra item</button>
+    <hr>
+    <Span>Itens Cadastrados</Span>
+    <ol id="listaObj">
+    
+    </ol>
+</div>
+<div id="pesquisa" class="aba" style="display: none;">
+    <hr>
+    <span>gerenciamento de pesquisa</span><br>
+    <span>nome da pesquisa</span>
+    <input type="text">
+    <br>
+    <span>descricao da pesquisa</span>
+    <input type="text">
+    <br>
+    <span>pontos necessario?</span>
+    <input type="text">
+    <br>
+    <span>estagio do game?</span>
+    <select name="" id="">
+        <option value="">Sobrevivencia individual</option>
+        <option value="">Sobrevivencia Grupo</option>
+        <option value="">Facção</option>
+        <option value="">Cidade</option>
+    </select>
+    <br>
+    <span>pesquisa relacionada</span>
+    <select name="" id="">
+        <option value="">Pesquisas cadastradas</option>
+    </select>
+    <span>Dependente(vem antes)</span>
+    <input type="radio" name="" id="">
+    <span>Dependencia(vem depois)</span>
+    <input type="radio" name="" id="">
+</div>    
+
